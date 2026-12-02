@@ -1,67 +1,73 @@
 /* ============================================================
-   COMPONENTS — Original M3 card language
-   Big soft cards, icon tiles, org pills, radial glow, colored
-   connect icons. Calm motion; bounce only on buttons.
+   COMPONENTS — Material You (M3 Expressive) & Hardware Notch Dock
+   Matte tonal surfaces, expressive pill/squircle morphing,
+   plus all preserved brand mark optical alignments.
    ============================================================ */
 
-/* ---------- Buttons (bounce stays here) ---------- */
+/* ---------- Expressive M3 Buttons ---------- */
 .btn {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    padding: 13px 26px;
+    padding: 13px 24px;
     border-radius: var(--r-full);
-    font-size: 0.95rem;
-    font-weight: 600;
-    letter-spacing: 0.005em;
+    font-size: 0.94rem;
+    font-weight: 700;
+    letter-spacing: -0.005em;
     text-decoration: none;
     border: none;
     cursor: pointer;
     white-space: nowrap;
     transition: transform var(--dur-1) var(--ease-pop),
+                border-radius var(--dur-1) var(--ease-pop),
                 box-shadow var(--dur-1) var(--ease),
                 background var(--dur-1) var(--ease);
 }
 
-.btn:hover { transform: scale(1.04); }
-.btn:active { transform: scale(0.96); }
+.btn:hover { transform: translateY(-1px); }
+.btn:active {
+    transform: scale(0.96);
+    border-radius: 16px;
+}
 
-.btn i { font-size: 0.88em; }
+.btn i { font-size: 0.9em; }
 
 .btn-solid {
-    background: var(--accent);
-    color: #fff;
-    box-shadow: 0 4px 16px rgba(103, 80, 164, 0.3);
+    background: var(--md-primary);
+    color: var(--md-on-primary);
+    box-shadow: var(--elev-1);
 }
 
-.btn-solid:hover { box-shadow: 0 8px 24px rgba(103, 80, 164, 0.4); }
+.btn-solid:hover { box-shadow: var(--elev-2); }
 
 .btn-soft {
-    background: var(--accent-soft);
-    color: var(--accent-ink);
+    background: var(--md-primary-container);
+    color: var(--md-on-primary-container);
 }
 
+.btn-soft:hover { filter: brightness(0.97); }
+
 .btn-line {
-    background: transparent;
-    border: 2px solid var(--line-strong);
-    color: var(--accent);
+    background: var(--md-surface-lowest);
+    border: 1.5px solid var(--md-outline-variant);
+    color: var(--md-on-surface);
 }
 
 .btn-line:hover {
-    background: var(--accent-soft);
-    border-color: var(--accent);
+    background: var(--md-surface-high);
+    border-color: var(--md-outline);
 }
 
-/* ---------- Tags (original colorful pills, static) ---------- */
+/* ---------- Tags (Tonal M3 Chips) ---------- */
 .tag {
     display: inline-flex;
     align-items: center;
-    padding: 7px 16px;
+    padding: 6px 14px;
     border-radius: var(--r-full);
-    font-size: 0.8rem;
-    font-weight: 600;
+    font-size: 0.79rem;
+    font-weight: 700;
     letter-spacing: 0.01em;
-    line-height: 1.5;
+    line-height: 1.45;
     white-space: nowrap;
 }
 
@@ -75,19 +81,19 @@
 .tag-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
 }
 
-/* ---------- Org pill label (original .org-label) ---------- */
+/* ---------- Org pill label ---------- */
 .org-pill {
     align-self: flex-start;
     display: inline-flex;
     align-items: center;
-    padding: 7px 12px;
+    padding: 6px 13px;
     border-radius: var(--r-full);
-    background: var(--bg-sunken);
-    color: var(--ink-soft);
-    font-size: 12px;
+    background: var(--md-surface-high);
+    color: var(--md-on-surface-variant);
+    font-size: 11.5px;
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: 0.02em;
@@ -95,15 +101,15 @@
 
 /* ---------- Icon tile ---------- */
 .icon-tile {
-    width: 64px;
-    height: 64px;
-    border-radius: var(--r-md);
+    width: 60px;
+    height: 60px;
+    border-radius: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--bg-inset);
+    background: var(--md-surface-container);
     flex: 0 0 auto;
-    font-size: 28px;
+    font-size: 26px;
     line-height: 1;
 }
 
@@ -113,8 +119,8 @@
 }
 
 .i8 {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
     object-fit: contain;
     display: block;
 }
@@ -130,7 +136,7 @@
     width: 48px;
     height: 48px;
     object-fit: contain;
-    border-radius: 12px;
+    border-radius: 14px;
     background: #fff;
     padding: 7px;
     box-sizing: border-box;
@@ -164,50 +170,40 @@
 
 .hero-socials a .i8 { width: 20px; height: 20px; }
 
-/* ---------- Cards ---------- */
+/* ---------- Matte Tonal Cards ---------- */
 .card {
-    background: var(--bg-raised);
-    border: 1px solid transparent;
-    border-radius: var(--r-lg);
-    padding: 34px;
-    box-shadow: var(--elev-1);
-    transition: transform var(--dur-2) var(--ease),
-                box-shadow var(--dur-2) var(--ease),
-                border-color var(--dur-2) var(--ease);
+    background: var(--md-surface-low);
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 28px;
+    padding: 30px;
+    transition: transform var(--dur-2) var(--ease-pop),
+                background-color var(--dur-2) var(--ease),
+                border-color var(--dur-2) var(--ease),
+                box-shadow var(--dur-2) var(--ease);
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-3px);
+    background: var(--md-surface-container);
     box-shadow: var(--elev-2);
 }
 
-/* Featured cards — radial purple glow like the original */
 .card-feature {
     position: relative;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    gap: 18px;
-    min-height: 300px;
-}
-
-.card-feature::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at top right, rgba(103, 80, 164, 0.12), transparent 45%);
-    pointer-events: none;
-}
-
-[data-theme="dark"] .card-feature::before {
-    background: radial-gradient(circle at top right, rgba(208, 188, 255, 0.1), transparent 45%);
+    gap: 16px;
+    min-height: 290px;
 }
 
 .card-feature > * { position: relative; }
 
-.card-feature:hover { border-color: var(--accent); }
+.card-feature:hover {
+    border-color: var(--md-outline);
+}
 
-.card-feature .h3 { font-size: 1.55rem; }
+.card-feature .h3 { font-size: 1.45rem; }
 
 .card-feature p {
     color: var(--ink-soft);
@@ -217,7 +213,7 @@
 
 .card-actions {
     display: flex;
-    gap: 12px;
+    gap: 10px;
     flex-wrap: wrap;
     margin-top: auto;
 }
@@ -245,9 +241,9 @@
 }
 
 .org-logo {
-    width: 72px;
-    height: 72px;
-    border-radius: 22px;
+    width: 68px;
+    height: 68px;
+    border-radius: 20px;
     object-fit: cover;
     display: block;
     border: 1px solid var(--line);
@@ -257,7 +253,7 @@
 /* ---------- Reveal on scroll ---------- */
 .reveal {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(18px);
     transition: opacity var(--dur-3) var(--ease),
                 transform var(--dur-3) var(--ease);
 }
@@ -267,82 +263,112 @@
     transform: none;
 }
 
-/* ---------- Navigation dock ---------- */
+/* ---------- Matte Top Hardware Notch Navigation Dock ---------- */
 .dock {
     position: fixed;
-    top: 24px;
+    top: 0;
     left: 50%;
     transform: translateX(-50%);
     z-index: 100;
     display: flex;
     align-items: center;
-    gap: 6px;
-    padding: 10px 18px;
-    max-width: calc(100vw - 32px);
+    gap: 4px;
+    padding: 6px 14px 8px;
+    max-width: calc(100vw - 24px);
     overflow-x: auto;
     scrollbar-width: none;
-    background: var(--bg-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--r-full);
-    box-shadow: var(--elev-3);
+    background: #101214;
+    color: #edf3f0;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: none;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    box-shadow: 0 12px 32px rgba(8, 12, 10, 0.24);
 }
 
 .dock::-webkit-scrollbar { display: none; }
 
+.dock-status {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 10px 0 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--md-primary-container);
+    white-space: nowrap;
+}
+
+.dock-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    background: #8bd4b8;
+}
+
+[data-theme="light"] .dock-status {
+    color: #a8f0d3;
+}
+
 .dock-item {
     flex: 0 0 auto;
-    width: 46px;
-    height: 46px;
+    width: 38px;
+    height: 36px;
     display: flex;
     align-items: center;
     justify-content: center;
     border-radius: var(--r-full);
     border: none;
     background: transparent;
-    color: var(--ink-faint);
-    font-size: 22px;
+    color: rgba(235, 241, 238, 0.66);
+    font-size: 16px;
     text-decoration: none;
     cursor: pointer;
     position: relative;
     transition: color var(--dur-1) var(--ease),
-                background var(--dur-1) var(--ease);
+                background var(--dur-1) var(--ease),
+                transform var(--dur-1) var(--ease-pop);
 }
 
 .dock-item:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
+    color: #fff;
+    background: rgba(255, 255, 255, 0.12);
 }
 
 .dock-item.active {
-    color: #fff;
-    background: var(--accent);
+    color: var(--md-on-primary-container);
+    background: var(--md-primary-container);
 }
 
 .dock-sep {
     flex: 0 0 auto;
     width: 1px;
-    height: 24px;
-    background: var(--line-strong);
-    margin: 0 6px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.14);
+    margin: 0 4px;
 }
 
-/* Tooltip */
+/* Tooltip below fixed notch */
 .dock-item::after {
     content: attr(data-tip);
     position: absolute;
     top: calc(100% + 12px);
     left: 50%;
-    transform: translateX(-50%) scale(0.85);
-    background: var(--ink);
-    color: var(--bg);
-    padding: 6px 13px;
-    border-radius: 10px;
-    font-size: 0.76rem;
-    font-weight: 560;
-    letter-spacing: 0.02em;
+    transform: translateX(-50%) scale(0.9);
+    background: #101214;
+    color: #f3f6f4;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
     white-space: nowrap;
     opacity: 0;
     pointer-events: none;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
     transition: opacity var(--dur-1) var(--ease),
                 transform var(--dur-1) var(--ease-pop);
 }
@@ -352,39 +378,33 @@
     transform: translateX(-50%) scale(1);
 }
 
-[data-theme="dark"] .dock {
-    background: #2a2438;
-    border-color: #5c5270;
-    box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45);
-}
-
-[data-theme="dark"] .dock-item {
-    color: #E6E1E5;
-}
-
 /* ---------- Footer ---------- */
 footer {
-    padding: 56px var(--gutter) 72px;
+    padding: 48px var(--gutter) 64px;
     text-align: center;
-    background: var(--bg-raised);
-    border-top: 1px solid var(--line);
+    background: var(--md-surface-container);
+    border-top: 1px solid var(--md-outline-variant);
 }
 
-footer .meta { color: var(--ink-faint); }
+footer .meta { color: var(--ink-soft); }
 
 /* ---------- Mobile dock ---------- */
 @media (max-width: 760px) {
     .dock {
         top: auto;
-        bottom: 20px;
+        bottom: 16px;
         padding: 8px 12px;
-        gap: 4px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 999px;
+        gap: 3px;
     }
 
+    .dock-status { display: none; }
+
     .dock-item {
-        width: 42px;
-        height: 42px;
-        font-size: 16px;
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
     }
 
     .dock-item::after { display: none; }
@@ -398,9 +418,9 @@ footer .meta { color: var(--ink-faint); }
 /* Featured-card marks share one horizontal, equal-size header row. */
 .card-mark-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .card-mark-row .icon-tile,
-.card-mark-row .logo-mark { width: 56px; height: 56px; border-radius: 18px; }
-.card-mark-row .icon-tile { font-size: 24px; }
-.card-mark-row .icon-tile .i8 { width: 32px; height: 32px; }
+.card-mark-row .logo-mark { width: 54px; height: 54px; border-radius: 16px; }
+.card-mark-row .icon-tile { font-size: 22px; }
+.card-mark-row .icon-tile .i8 { width: 30px; height: 30px; }
 .logo-mark.logo-log { content: url("../assets/icons/brands/log-2026-light.png"); background: #fff; padding: 6px; object-fit: contain; }
 [data-theme="dark"] .logo-mark.logo-log { content: url("../assets/icons/brands/log-2026-dark.png"); background: #12141b; border-color: #343846; }
 
@@ -448,16 +468,6 @@ footer .meta { color: var(--ink-faint); }
 [data-theme="dark"] .org-logo.brand-community {
     background: #182746;
     border-color: #29416f;
-}
-
-/* Masters' Union favicon: explicitly inverted for reliable contrast in both themes. */
-.logo-mark.logo-masters-union,
-[data-theme="dark"] .logo-mark.logo-masters-union {
-    background: #ffffff !important;
-    border-color: #d8d8dc !important;
-    filter: none !important;
-    padding: 7px !important;
-    object-fit: contain;
 }
 
 /* Official Masters' Union favicon, served by mastersunion.org. */
