@@ -2,67 +2,7 @@
    SECTIONS — Material You Expressive Layout on Full Content Grid
    ============================================================ */
 
-/* ================= TOPBAR SEED SWITCHER + HERO ================= */
-.hero-topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    margin-bottom: clamp(28px, 4.2vw, 44px);
-    flex-wrap: wrap;
-}
-
-.seed-bar {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px 6px;
-    border-radius: var(--r-full);
-    background: var(--md-surface-container);
-    border: 1px solid var(--md-outline-variant);
-}
-
-.seed-label {
-    font-size: 11.5px;
-    font-weight: 700;
-    color: var(--ink-soft);
-    padding: 0 6px 0 8px;
-}
-
-.seed-pill {
-    appearance: none;
-    border: 0;
-    background: transparent;
-    color: var(--ink-soft);
-    border-radius: var(--r-full);
-    padding: 5px 11px;
-    font-size: 12px;
-    font-weight: 700;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    cursor: pointer;
-    font-family: inherit;
-    transition: background 150ms ease, color 150ms ease, transform 180ms var(--ease-pop);
-}
-
-.seed-pill:hover {
-    color: var(--ink);
-    background: var(--md-surface-high);
-}
-
-.seed-pill.active {
-    background: var(--md-primary-container);
-    color: var(--md-on-primary-container);
-}
-
-.seed-swatch {
-    width: 10px;
-    height: 10px;
-    border-radius: 99px;
-    box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.75);
-}
-
+/* ================= HERO ================= */
 .status-pill {
     display: inline-flex;
     align-items: center;
