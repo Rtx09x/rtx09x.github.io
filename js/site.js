@@ -58,27 +58,49 @@
     const socialIcon = (s) =>
         `<a href="${esc(s.url)}" target="_blank" rel="noreferrer" aria-label="${esc(s.label)}">${imgIco(s.icon, 'i8 i8-social')}</a>`;
 
-    /* ---------- nav dock ---------- */
+    /* ---------- nav dock (notched pill keeping single-click nav) ---------- */
     document.getElementById('dock').innerHTML =
+        `<span class="dock-status"><span class="dock-dot" aria-hidden="true"></span><span id="dockSectionLabel">Home</span></span>
+         <span class="dock-sep"></span>` +
         d.nav.map((n) =>
             `<a href="#${esc(n.id)}" class="dock-item" data-tip="${esc(n.tip)}" data-sec="${esc(n.id)}" aria-label="${esc(n.tip)}">${faIco(n.fa)}</a>`
         ).join('') +
         `<span class="dock-sep"></span>
-         <button class="dock-item" id="themeToggle" data-tip="Theme" aria-label="Toggle theme"><i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i></button>`;
+         <button class="dock-item" id="themeToggle" data-tip="Light / Dark" aria-label="Toggle theme"><i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i></button>`;
 
     /* ---------- hero ---------- */
     const p = d.profile;
+    const seeds = [
+        ['tide', 'Tide', '#1F5C49'],
+        ['sunbeam', 'Sunbeam', '#8E471E'],
+        ['orbit', 'Orbit', '#265796'],
+        ['iris', 'Iris', '#6750A4'],
+    ];
+    const activeSeed = document.documentElement.getAttribute('data-seed') || 'tide';
     document.getElementById('home').innerHTML = `
-        <div class="section-inner hero-grid">
-            <div class="hero-main">
-                <h1 class="display hero-name">${esc(p.name)}</h1>
-                <p class="hero-role">${esc(p.role)}</p>
-                <p class="body hero-bio">${esc(p.bio)}</p>
-                <div class="hero-ctas">${p.ctas.map(btn).join('')}</div>
-                <div class="hero-socials">${p.socials.map(socialIcon).join('')}</div>
+        <div class="section-inner">
+            <div class="hero-topbar">
+                ${p.status ? `<span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>${esc(p.status)}</span>` : `<span class="eyebrow">Portfolio</span>`}
+                <div class="seed-bar" role="group" aria-label="Material You palette theme">
+                    <span class="seed-label">Material You</span>
+                    ${seeds.map(([id, label, color]) => `
+                        <button type="button" class="seed-pill ${activeSeed === id ? 'active' : ''}" data-seed-choice="${id}">
+                            <span class="seed-swatch" style="background:${color}"></span>
+                            <span>${label}</span>
+                        </button>`).join('')}
+                </div>
             </div>
-            <div class="hero-portrait-wrap">
-                <img class="hero-portrait" src="assets/profile.jpg" alt="Portrait of ${esc(p.name)}" width="320" height="320" style="width:min(320px,72vw);height:min(320px,72vw);object-fit:cover;flex:none">
+            <div class="hero-grid">
+                <div class="hero-main">
+                    <h1 class="display hero-name">${esc(p.name)}</h1>
+                    <p class="hero-role">${esc(p.role)}</p>
+                    <p class="body hero-bio">${esc(p.bio)}</p>
+                    <div class="hero-ctas">${p.ctas.map(btn).join('')}</div>
+                    <div class="hero-socials">${p.socials.map(socialIcon).join('')}</div>
+                </div>
+                <div class="hero-portrait-wrap">
+                    <img class="hero-portrait" src="assets/profile.jpg?v=20261203-pic" alt="Portrait of ${esc(p.name)}" width="320" height="320" style="width:min(320px,72vw);height:min(320px,72vw);object-fit:cover;flex:none">
+                </div>
             </div>
         </div>`;
 
@@ -415,7 +437,7 @@
 
     /* ================= behaviors ================= */
 
-    /* Theme */
+    /* Theme & Material You Seed */
     const html = document.documentElement;
     const themeIcon = document.getElementById('themeIcon');
     const applyThemeIcon = () => {
@@ -431,8 +453,20 @@
         applyThemeIcon();
     });
 
+    const seedButtons = [...document.querySelectorAll('[data-seed-choice]')];
+    seedButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            const next = button.getAttribute('data-seed-choice');
+            html.setAttribute('data-seed', next);
+            localStorage.setItem('paletteSeed', next);
+            seedButtons.forEach((btn) => btn.classList.toggle('active', btn === button));
+        });
+    });
+
     /* Scroll-spy */
     const dockItems = [...document.querySelectorAll('.dock-item[data-sec]')];
+    const dockLabel = document.getElementById('dockSectionLabel');
+    const secTipMap = Object.fromEntries(d.nav.map((n) => [n.id, n.tip]));
     const sections = [...document.querySelectorAll('main section[id]')];
     let ticking = false;
     const spy = () => {
@@ -441,6 +475,7 @@
         let current = sections[0]?.id;
         for (const s of sections) if (pos >= s.offsetTop) current = s.id;
         dockItems.forEach((i) => i.classList.toggle('active', i.dataset.sec === current));
+        if (dockLabel && current) dockLabel.textContent = secTipMap[current] || current;
     };
     window.addEventListener('scroll', () => {
         if (!ticking) { ticking = true; requestAnimationFrame(spy); }

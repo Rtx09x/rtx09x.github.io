@@ -1,28 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-seed="tide">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rudra Tiwari &middot; Agent Infrastructure, Scientific ML, Developer Tools</title>
+    <title>Rudra Tiwari · Agent Infrastructure, Scientific ML, Developer Tools</title>
     <meta name="description"
         content="Portfolio of Rudra Tiwari, an independent developer-researcher building agent infrastructure, scientific ML systems, and practical developer tools.">
     <script>
-        /* Set theme before first paint to avoid flash */
+        /* Set theme & Material You palette seed before first paint */
         if (localStorage.getItem('theme') === 'dark') {
             document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        var savedSeed = localStorage.getItem('paletteSeed');
+        if (savedSeed && ['tide', 'sunbeam', 'orbit', 'iris'].indexOf(savedSeed) !== -1) {
+            document.documentElement.setAttribute('data-seed', savedSeed);
         }
     </script>
     <link rel="icon" href="favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/tokens.css">
-    <link rel="stylesheet" href="css/typography.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/components.css?v=20260825-mu-favicon">
-    <link rel="stylesheet" href="css/sections.css?v=20260826-gallery-v2">
+    <link rel="stylesheet" href="css/tokens.css?v=20261203-m3">
+    <link rel="stylesheet" href="css/typography.css?v=20261203-m3">
+    <link rel="stylesheet" href="css/layout.css?v=20261203-m3">
+    <link rel="stylesheet" href="css/components.css?v=20261203-m3">
+    <link rel="stylesheet" href="css/sections.css?v=20261203-m3-left">
     <link rel="stylesheet" href="css/blog-covers.css?v=20260907-rocket-cover">
 </head>
 
@@ -50,7 +54,7 @@
         </p>
     </noscript>
 
-    <script src="js/site.js?v=20260826-gallery-v2" defer></script>
+    <script src="js/site.js?v=20261203-m3" defer></script>
 </body>
 
 </html>

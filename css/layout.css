@@ -1,6 +1,5 @@
 /* ============================================================
-   LAYOUT — Full-viewport sections, proximity snap
-   Short sections fill the screen; taller ones grow.
+   LAYOUT — Buttery natural scrolling + M3 section rhythm
    ============================================================ */
 
 * {
@@ -11,39 +10,36 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-snap-type: y proximity;
-    scroll-padding-top: 0;
+    scroll-padding-top: 72px;
 }
 
 body {
     background: var(--bg);
     color: var(--ink);
-    transition: background var(--dur-2) var(--ease), color var(--dur-2) var(--ease);
+    transition: background-color var(--dur-2) var(--ease), color var(--dur-2) var(--ease);
 }
 
 ::selection {
-    background: var(--accent-soft);
-    color: var(--accent-ink);
+    background: var(--md-primary-container);
+    color: var(--md-on-primary-container);
 }
 
 main {
     display: block;
 }
 
-/* Full-viewport sections — one screen, then the next */
 section {
-    min-height: 100dvh;
-    padding: 108px var(--gutter) 56px;
+    padding: clamp(72px, 9vh, 108px) var(--gutter);
     position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: safe center;
-    scroll-snap-align: start;
-    scroll-snap-stop: normal;
 }
 
 #home.hero {
-    padding-top: 120px;
+    min-height: min(94dvh, 880px);
+    padding-top: 84px;
+    padding-bottom: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .section-inner {
@@ -52,36 +48,31 @@ section {
     width: 100%;
 }
 
-/* Hairline rule between sections */
+/* Soft Material divider rule */
 section + section {
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--md-outline-variant);
 }
 
-/* Section header block */
-/* Section header — no pills, plain eyebrow text */
 .section-head {
-    margin-bottom: clamp(40px, 6vw, 60px);
+    margin-bottom: clamp(32px, 5vw, 48px);
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
 }
 
 .section-head .h2 {
-    max-width: 16ch;
+    max-width: 19ch;
 }
 
-/* Focus visible for keyboard users */
 :focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2.5px solid var(--md-primary);
     outline-offset: 3px;
     border-radius: var(--r-xs);
 }
 
-/* Reduced motion: honor user preference globally */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
-        scroll-snap-type: none;
     }
     *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -91,16 +82,19 @@ section + section {
 }
 
 @media (max-width: 760px) {
-    html { scroll-padding-top: 0; }
+    html { scroll-padding-top: 20px; }
 
     section {
-        min-height: 100dvh;
-        padding: 40px var(--gutter) 108px;
-        justify-content: flex-start;
+        padding: 56px var(--gutter) 64px;
     }
 
     #home.hero {
-        padding-top: 32px;
-        padding-bottom: 108px;
+        min-height: auto;
+        padding-top: 28px;
+        padding-bottom: 56px;
+    }
+
+    #connect {
+        padding-bottom: 112px;
     }
 }
