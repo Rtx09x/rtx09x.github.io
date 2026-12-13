@@ -1,8 +1,8 @@
 {
   "profile": {
     "name": "Rudra Tiwari",
-    "role": "Founder, Catalyst | Scientific AI, research systems & public software",
-    "bio": "I build Catalyst, an AI-native scientific discovery workspace for materials research, alongside original ML research and public software. Winner at the OpenAI International Codex Hackathon, I care about systems that survive beyond the demo.",
+    "role": "Research engineer · Scientific AI & hardware",
+    "bio": "Four models on the Matbench leaderboard. OpenAI International Codex Hackathon winner. Founder of Open Research.",
     "tags": [],
     "ctas": [
       {
@@ -48,9 +48,9 @@
     "tag": "Who I am",
     "title": "About",
     "body": [
-      "I build public systems for scientific discovery, practical AI, and software that has to keep working after launch day. My flagship work is Catalyst, an AI-native workspace that turns scattered scientific evidence into clearer material-discovery decisions.",
-      "Alongside product work, I research small-data materials ML through TRIADS, contribute to OpenAI Parameter Golf, and maintain open-source software such as Shippy. I like hard technical problems, but I like shipping useful things even more.",
-      "Away from the terminal, I build RC planes and PCs, make music and videos, and keep finding rabbit holes that are far too interesting to leave alone."
+      "I’m Rudra, a first-year electronics student at the University of Delhi. I’m doing research in metamaterials as a student researcher at the <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7517851706156605440/\" target=\"_blank\" rel=\"noopener\">Inter-University Accelerator Centre (IUAC)</a>.",
+      "I’d just finished school when I walked into my first research conference at IIT Delhi. I walked out with a Learning on Graphs award and the beginnings of an idea for Catalyst. A few months later, I led engineering for the team that took Catalyst to third place at OpenAI’s International Codex Hackathon.",
+      "My first research meetup took two venue changes, five people and one laptop. Today I lead <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7510713210094948353/\" target=\"_blank\" rel=\"noopener\">GirlScript Foundation’s Delhi NCR chapter</a> and I’m a <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7524383212400271360/\" target=\"_blank\" rel=\"noopener\">Google Gemini Student Ambassador</a>."
     ],
     "focus": [
       {
@@ -111,79 +111,142 @@
     "lede": "Scientific AI, materials ML, and public software built to hold up outside the demo.",
     "featured": [
       {
-        "org": "Catalyst",
-        "name": "Catalyst",
-        "iconBg": "#322646",
-        "iconColor": "#ffffff",
-        "desc": "An AI-native scientific discovery workspace for materials research. Catalyst connects literature, datasets, evidence graphs, structure and property inspection, spectra, candidate comparison, project memory, and agent workflows.",
-        "tags": [
-          {
-            "label": "Scientific AI",
-            "tone": "violet"
-          },
-          {
-            "label": "Materials discovery",
-            "tone": "moss"
-          },
-          {
-            "label": "Research systems",
-            "tone": "sky"
-          }
-        ],
+        "name": "RudraNet",
+        "model": "crystal",
+        "desc": "RudraNet ranks fourth worldwide on the Matbench leaderboard for exfoliation energy. It predicts how much energy it takes to peel a single atomic layer from a crystal.",
         "links": [
           {
-            "label": "Source",
-            "url": "https://github.com/Rtx09x/catalyst",
-            "style": "solid"
+            "label": "Leaderboard",
+            "url": "https://matbench.materialsproject.org/Full%20Benchmark%20Data/matbench_v0.1_RudraNet/"
+          },
+          {
+            "label": "All four results",
+            "url": "#research"
           }
-        ],
-        "icon": "assets/icons/brands/catalyst-logo.svg"
+        ]
       },
       {
-        "org": "Rtx09x",
-        "name": "TRIADS",
-        "iconBg": "#DDEFE1",
-        "iconColor": "#1F5E34",
-        "desc": "A parameter-efficient recursive attention architecture for materials-property prediction in small-data regimes. Code, pretrained weights, and benchmark results are paired with a Zenodo preprint.",
-        "tags": [
+        "name": "PaperClip",
+        "model": "devices",
+        "desc": "I built PaperClip to make an Android phone feel like part of the Apple ecosystem. Drop a file on your MacBook’s notch to send it to Android. Snap a photo on your phone and paste it straight into a document on your Mac.",
+        "links": [
           {
-            "label": "PyTorch",
-            "tone": "violet"
+            "label": "Watch the film",
+            "url": "https://rtx09x.github.io/paperclip/#cinema-stage"
           },
           {
-            "label": "Research software",
-            "tone": "clay"
-          },
-          {
-            "label": "Materials ML",
-            "tone": "sage"
+            "label": "Source",
+            "url": "https://github.com/Rtx09x/paperclip"
           }
-        ],
+        ]
+      },
+      {
+        "name": "Open Research",
+        "model": "papers",
+        "desc": "I’m the founder of Open Research, a place where anyone can propose a research question, check a proof or build on a result. I’ve published 26 research papers there to date, including eight on computing with materials that remember their past.",
+        "links": [
+          {
+            "label": "Research index",
+            "url": "#papers"
+          },
+          {
+            "label": "Founding projects",
+            "url": "https://github.com/Rtx09x/Open-Research#preprints"
+          }
+        ]
+      },
+      {
+        "name": "FruitFly",
+        "model": "fly",
+        "desc": "We took the wiring of a real fruit fly’s brain and built a working simulation on a laptop. When I swat at the webcam, the fly on screen takes off. Its speed and direction come from the activity of 139,255 simulated neurons.",
+        "links": [
+          {
+            "label": "Run the simulation",
+            "url": "https://github.com/Rtx09x/fruitfly/tree/codex/buildathon-demo#run"
+          },
+          {
+            "label": "How it works",
+            "url": "https://github.com/Rtx09x/fruitfly/tree/codex/buildathon-demo#what-actually-runs"
+          }
+        ]
+      },
+      {
+        "name": "Cutu Circuits",
+        "model": "robot",
+        "desc": "I built Spidey, a walking robot with six wire legs and three tiny motors. For DevDay, we built Cutu Circuits, a workshop where you can design a robot in 3D, wire its circuit, write its firmware and send the real thing walking across your desk.",
+        "links": [
+          {
+            "label": "Meet Spidey",
+            "url": "https://github.com/Rtx09x/cutie-circuits-spidey"
+          },
+          {
+            "label": "DevDay project",
+            "url": "https://github.com/Rtx09x/Devday"
+          }
+        ]
+      },
+      {
+        "name": "TRIADS",
+        "model": "recursion",
+        "desc": "How much stress can steel take before it permanently changes shape? With just 312 steel samples to learn from, I designed a neural network that revisits its prediction, refining it on every pass without adding a single parameter.",
+        "links": [
+          {
+            "label": "Preprint",
+            "url": "https://doi.org/10.5281/zenodo.19200579"
+          },
+          {
+            "label": "Models",
+            "url": "https://huggingface.co/Rtx09x/TRIADS"
+          },
+          {
+            "label": "Source",
+            "url": "https://github.com/Rtx09x/TRIADS"
+          }
+        ]
+      },
+      {
+        "name": "OpenAI Parameter Golf",
+        "model": "compression",
+        "aside": "I’ve spent longer deciding what to have for breakfast.",
+        "desc": "I’m a contributor to OpenAI Parameter Golf, a global competition to discover machine learning research talent. I had ten minutes on eight H100 GPUs to train a language model that fit, code included, in 16 MB.",
+        "links": [
+          {
+            "label": "The challenge",
+            "url": "https://openai.com/index/what-parameter-golf-taught-us/"
+          },
+          {
+            "label": "8-GPU entry",
+            "url": "https://github.com/openai/parameter-golf/pull/1694"
+          },
+          {
+            "label": "1-GPU entry",
+            "url": "https://github.com/openai/parameter-golf/pull/1353"
+          }
+        ]
+      },
+      {
+        "name": "Catalyst",
+        "model": "catalyst",
+        "desc": "Catalyst is a research workspace for discovering new materials. I built the engine that lets scientists screen candidates and inspect their crystal structures. As engineering lead, I took our team to third place at OpenAI’s International Codex Hackathon.",
         "links": [
           {
             "label": "Source",
-            "url": "https://github.com/Rtx09x/TRIADS",
-            "style": "solid"
+            "url": "https://github.com/Rtx09x/catalyst"
           },
           {
-            "label": "Preprint",
-            "url": "https://doi.org/10.5281/zenodo.19200579",
-            "style": "line"
+            "label": "Winning build",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483823122261925890/"
           }
-        ],
-        "fa": "fas fa-microscope",
-        "brandIcons": [
-          "assets/icons/brands/zenodo-user.png",
-          "assets/icons/brands/cern-white.png"
-        ],
-        "brandFirst": true
-      },
+        ]
+      }
+    ],
+    "archive": [
       {
         "name": "Shippy",
         "org": "Shippy Music",
         "iconBg": "#DDE8FF",
         "iconColor": "#1565C0",
-        "desc": "Open-source Android music app built in Kotlin. I maintain architecture, playback and library experience, and the long-term bug-fixing work that turns a codebase into a product.",
+        "desc": "I maintain playback, library management and the Android architecture for this open-source Kotlin music player.",
         "tags": [
           {
             "label": "Kotlin",
@@ -209,37 +272,15 @@
         ]
       },
       {
-        "name": "Parameter Golf",
-        "org": "Rtx09x",
-        "iconBg": "#FFF0D1",
-        "iconColor": "#8A4D00",
-        "desc": "OpenAI Parameter Golf work: small LM training, compression constraints, and PR-frontier analysis under the 16MB limit.",
-        "tags": [
-          {
-            "label": "Compression",
-            "tone": "clay"
-          },
-          {
-            "label": "LLMs",
-            "tone": "violet"
-          }
-        ],
-        "url": "https://github.com/Rtx09x/parameter-golf",
-        "fa": "fas fa-golf-ball-tee",
-        "links": [
-          {
-            "label": "OpenAI PRs",
-            "url": "https://github.com/openai/parameter-golf/pull/1694",
-            "style": "solid"
-          }
-        ],
-        "brandIcons": [
-          "assets/icons/brands/openai-black.svg"
-        ],
-        "brandFirst": true
-      }
-    ],
-    "archive": [
+        "name": "CrystalFold",
+        "desc": "Model weights and an evaluation script for Matbench Discovery.",
+        "url": "https://github.com/Rtx09x/mbdiscovery"
+      },
+      {
+        "name": "Chalta Hai",
+        "desc": "I misread a civic services hackathon brief and built a 3D game about civic sense. I liked the game enough to finish it.",
+        "url": "https://github.com/Rtx09x/Chalta-Hai"
+      },
       {
         "name": "ANCP",
         "org": "TwentySevenLabs",
@@ -265,7 +306,7 @@
       },
       {
         "name": "ALB",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#DDE8FF",
         "iconColor": "#1565C0",
         "desc": "Universal model gateway and provider load balancer for Codex-style agent clients.",
@@ -284,7 +325,7 @@
       },
       {
         "name": "BloodGrid",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#FFCDD2",
         "iconColor": "#C62828",
         "desc": "Local-first regional blood-network simulation and decision-support workspace for Jharkhand.",
@@ -322,7 +363,7 @@
       },
       {
         "name": "Agentic Skills",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#FFF0D1",
         "iconColor": "#8A4D00",
         "desc": "High-agency agent skills for executable specs and end-to-end shipping, forming the public skill layer behind clearer planning and ship-ready workflows.",
@@ -341,7 +382,7 @@
       },
       {
         "name": "Munchkin",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#EADDFF",
         "iconColor": "#4F378B",
         "desc": "Cross-platform multi-account manager for Codex, Gemini, and Qwen CLIs with encrypted storage, fast switching, quota tracking, and load balancing.",
@@ -360,7 +401,7 @@
       },
       {
         "name": "supergit",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#DDEFE1",
         "iconColor": "#1F5E34",
         "desc": "Lightweight terminal Git assistant: init, commits, sync, branch switching, and undo flows with guided prompts and safer defaults.",
@@ -379,7 +420,7 @@
       },
       {
         "name": "Piko",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#DDE8FF",
         "iconColor": "#1565C0",
         "desc": "Tiny AI focus companion for Chrome. Lightweight, focused, and easy to try.",
@@ -398,7 +439,7 @@
       },
       {
         "name": "Meow-Mocks",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#DDE8FF",
         "iconColor": "#1565C0",
         "desc": "Web-based mock test platform driven by JSON exam definitions: timed exams, review flow, results breakdowns, analysis views.",
@@ -417,7 +458,7 @@
       },
       {
         "name": "YouTube TLDR",
-        "org": "Rtx09x",
+        "org": "rtx09x",
         "iconBg": "#FFCDD2",
         "iconColor": "#C62828",
         "desc": "Distraction-blocking Chrome extension that redirects YouTube viewing into an AI-generated summary first.",
@@ -444,7 +485,7 @@
       {
         "name": "Catalyst Zero Research",
         "role": "Founder & operator",
-        "desc": "Research umbrella for materials science, scientific ML, and AI-native research systems. It is the home for Catalyst-branded material-discovery work.",
+        "desc": "My lab for materials discovery and scientific machine learning, home to the research behind Catalyst.",
         "tags": [
           {
             "label": "Materials science",
@@ -462,7 +503,7 @@
       {
         "name": "TwentySevenLabs",
         "role": "Founder & operator",
-        "desc": "Independent lab for agent infrastructure, developer tools, protocols, and practical AI systems.",
+        "desc": "We build tools for AI agents, from a compiler protocol that explains how to repair a build to a gateway that routes requests between models.",
         "logo": "assets/icons/brands/twentysevenlabs.png",
         "tags": [
           {
@@ -480,7 +521,7 @@
       {
         "name": "Catalyst AI Community",
         "role": "Founder & operator",
-        "desc": "A campus community for students interested in AI, scientific research, and practical building. The aim is less passive consumption and more finding collaborators and shipping work.",
+        "desc": "The campus meetup that started with five people and a laptop. We bring students together to read papers and build their first experiments.",
         "tags": [
           {
             "label": "AI community",
@@ -503,7 +544,7 @@
       {
         "name": "Shippy Music",
         "role": "Founder & maintainer",
-        "desc": "Open-source music software focused on a full, flexible listening experience across sources and personal libraries.",
+        "desc": "I work on the Android player, keeping playback and libraries working across local files, downloads and streams.",
         "logo": "https://avatars.githubusercontent.com/u/309844582?v=4",
         "tags": [
           {
@@ -529,7 +570,7 @@
     "title": "Research & writing",
     "lede": "Preprints, artifacts, and open-source contributions behind the scientific work.",
     "featured": {
-      "org": "Rtx09x · Preprint · 2026",
+      "org": "rtx09x · Preprint · 2026",
       "name": "TRIADS: Tiny Recursive Information-Attention with Deep Supervision",
       "desc": "A recursive, parameter-efficient architecture for materials-property prediction in small-data settings, combining weight-tied reasoning, deep supervision, and physics-informed features.",
       "note": "Rudra Tiwari · DOI: 10.5281/zenodo.19200579",
@@ -571,6 +612,178 @@
         "title": "OpenAI Parameter Golf contributions",
         "sub": "Small-model training, compression constraints, and public pull requests.",
         "url": "https://github.com/openai/parameter-golf/pull/1694"
+      }
+    ],
+    "results": [
+      {
+        "task": "Exfoliation energy",
+        "value": "35.8852",
+        "unit": "meV/atom",
+        "key": "jdft2d",
+        "rank": "4th"
+      },
+      {
+        "task": "Experimental band gap",
+        "value": "0.3372",
+        "unit": "eV",
+        "key": "expt_gap",
+        "rank": "7th"
+      },
+      {
+        "task": "Steel yield strength",
+        "value": "91.2028",
+        "unit": "MPa",
+        "key": "steels",
+        "rank": "8th"
+      },
+      {
+        "task": "Phonon frequency",
+        "value": "41.2513",
+        "unit": "cm⁻¹",
+        "key": "phonons",
+        "rank": "12th"
+      }
+    ],
+    "papers": [
+      {
+        "title": "A General Compiler for Interactive and Composable Hysteretic Systems",
+        "url": "https://doi.org/10.5281/zenodo.24847281",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Boundary Influence and Certified Fixed-Angle QAOA on Cubic Graphs",
+        "url": "https://doi.org/10.5281/zenodo.24847219",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Counterexamples and Length Bounds for Permutation-Invariant Quantum Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847027",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Critical Resource Thresholds and Accuracy Laws for Approximate Symmetric Quantum Recovery",
+        "url": "https://doi.org/10.5281/zenodo.24847090",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Direction-Sensitive Composition of Permutation-Invariant Quantum Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847226",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Exact Feasibility and the Limits of Spin-Moment Relaxations",
+        "url": "https://doi.org/10.5281/zenodo.24847087",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Geometry, Rigidity, and Shortening of Symmetric Quantum Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847083",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Information Capacity, Precision and Robustness in Hysteretic Computing Networks",
+        "url": "https://doi.org/10.5281/zenodo.24847265",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Optimal Flagged Recovery for Stabilizer Encodings under Depolarizing Noise",
+        "url": "https://doi.org/10.5281/zenodo.24847235",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Optimal Particle-Loss Recovery and Its Separation from Coherent Error Correction",
+        "url": "https://doi.org/10.5281/zenodo.24847095",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Phase Descent and Certificate-Preserving Synthesis for Graph-State Equivalence",
+        "url": "https://doi.org/10.5281/zenodo.24847215",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Phase Variation, Support, and Physical Length in Symmetric Quantum Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847076",
+        "category": "Quantum information"
+      },
+      {
+        "title": "Physical Resource Complexity of Hysteretic State Machines",
+        "url": "https://doi.org/10.5281/zenodo.24847241",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Programming Hysteretic Matter with Scalar Waveforms: Realizability and Resource Frontiers",
+        "url": "https://doi.org/10.5281/zenodo.24847247",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Sparse Hysteretic Computation: Universality, Feedback and Architectural Resource Laws",
+        "url": "https://doi.org/10.5281/zenodo.24847253",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Stored-Program Computing with Interacting Hysterons",
+        "url": "https://doi.org/10.5281/zenodo.24847275",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Symmetry and Erasure Restrictions on High-Dimensional Quantum Error-Detecting Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847230",
+        "category": "Quantum information"
+      },
+      {
+        "title": "The Computational Complexity of Hysteretic State-Machine Synthesis",
+        "url": "https://doi.org/10.5281/zenodo.24847273",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Universal Reciprocal Hysteretic Computation",
+        "url": "https://doi.org/10.5281/zenodo.24847263",
+        "category": "Computing with memory"
+      },
+      {
+        "title": "Weighted Phase Interpolation for Short Permutation-Invariant Quantum Codes",
+        "url": "https://doi.org/10.5281/zenodo.24847059",
+        "category": "Quantum information"
+      },
+      {
+        "title": "TRIADS: Tiny Recursive Information-Attention with Deep Supervision",
+        "url": "https://doi.org/10.5281/zenodo.19200579",
+        "category": "Machine learning & information theory"
+      },
+      {
+        "title": "Why \"Infinite\" Lossless Compression Fails: A Clarifying Framework",
+        "url": "https://doi.org/10.5281/zenodo.18404002",
+        "category": "Machine learning & information theory"
+      },
+      {
+        "title": "Structure and Uncertainty in Resistance-Based Fault Diagnosis",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/engineering/resistance-fault-diagnosis/preprint/structure_uncertainty_fault_diagnosis.pdf",
+        "category": "Founding collection"
+      },
+      {
+        "title": "Sparse Conductance Recovery from Effective-Resistance Queries",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/engineering/sparse-conductance-recovery/preprint/sparse_conductance_recovery.pdf",
+        "category": "Founding collection"
+      },
+      {
+        "title": "Symmetric Quantum Error-Correcting Codes: Finite Minima, General Lower Bounds, and Phase-Twisted Constructions",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/physics/symmetric-quantum-error-correction/preprint/symmetric_quantum_error_correcting_codes.pdf",
+        "category": "Founding collection"
+      },
+      {
+        "title": "Adaptive-Weight Sequential Calibration Beyond T²⁄³: Deletion-Augmented Local-Trace Induction and Exact Rational Certification",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/computer-science/sequential-calibration/preprint/adaptive_weight_sequential_calibration.pdf",
+        "category": "Founding collection"
+      },
+      {
+        "title": "A Tight Competitive-Ratio Bracket for Advanced Harmonic with Tiny Best Fit",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/computer-science/online-bin-packing/preprint/deterministic_online_bin_packing.pdf",
+        "category": "Founding collection"
+      },
+      {
+        "title": "Structural Obstructions for Zero-Error Codes on Powers of the Seven-Cycle",
+        "url": "https://github.com/Rtx09x/Open-Research/blob/main/mathematics/seven-cycle-shannon-capacity/preprint/seven_cycle_shannon_capacity_obstructions.pdf",
+        "category": "Founding collection"
       }
     ]
   },
@@ -630,6 +843,32 @@
     "lede": "Selected wins, hosted gatherings, and events, ordered by relevance rather than chronology.",
     "items": [
       {
+        "title": "Mixture of Experts",
+        "date": "Activate × Offline · Gurugram",
+        "desc": "I spoke with Vikram Chopra of Cars24 about agents, asked ixigo’s Aloke Bajpai why AI adoption lags behind its capabilities, and met Dhruv Sharma of AngelList India.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517559991227047936/"
+      },
+      {
+        "date": "2026 · 2× Finalist",
+        "title": "IIT ISM Dhanbad E-Summit",
+        "desc": "I pitched Catalyst solo in the PitchFund final and reached the VentureX final with my team’s BloodGrid simulation. Two finals in five days.",
+        "url": "https://github.com/Rtx09x/catalyst",
+        "icon": "https://ik.imagekit.io/syustaging/SYU_PREPROD/logo_ruR49dQjz.webp?tr=w-3840",
+        "iconBg": "#EADDFF",
+        "iconColor": "#4F378B",
+        "icon2": null
+      },
+      {
+        "date": "2026 · Academia invite",
+        "title": "SEMICON India 2026",
+        "desc": "Invited with Academia access to the conference and exhibition at Yashobhoomi, spanning semiconductor manufacturing, RISC-V, advanced compute and quantum hardware.",
+        "url": "https://www.semiconindia.org/",
+        "icon": "https://www.semiconindia.org/sites/semiconindia.org/files/styles/555x370/public/2024-03/logo%20with%20border_0.jpg.webp?h=9b267253&itok=u4lAKEsp",
+        "iconBg": "#DDE8FF",
+        "iconColor": "#1565C0",
+        "icon2": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/amd.svg"
+      },
+      {
         "date": "2026 · Physical AI",
         "title": "VYOMA Innovation Challenge Finale",
         "desc": "Attended the IIIT-Delhi finale showcasing multilingual, offline AI hardware built on Suno Sutra for public-interest use cases.",
@@ -683,16 +922,6 @@
         "icon2": "https://ik.imagekit.io/syustaging/SYU_PREPROD/LOGO_9OUUfvliq.webp?tr=w-3840"
       },
       {
-        "date": "2026 · 1st Prize",
-        "title": "Agent{a}thon: NCR",
-        "desc": "Won 1st Prize solo with Catalyst in the open-innovation track at Paytm.",
-        "url": "https://www.linkedin.com/posts/rtx09x_hackathon-ai-aiagents-activity-7476959909159297025-YGEH",
-        "icon": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/paytm.svg",
-        "iconBg": "#EADDFF",
-        "iconColor": "#4F378B",
-        "icon2": null
-      },
-      {
         "date": "2026 · Track winner",
         "title": "ElevenLabs AI Meetup",
         "desc": "Track winner at the ElevenLabs AI Meetup hosted at Microsoft India, building with voice agents and real-time conversational AI.",
@@ -706,7 +935,7 @@
       {
         "date": "2026 · Award recipient",
         "title": "AI Builders Mixer: Delhi Edition",
-        "desc": "Extended a two-model self-play exercise into six models competing against one another and earned event recognition at Masters' Union.",
+        "desc": "A FlutterFlow community gathering where I won a golden enamel pin and met the local builder community.",
         "url": "",
         "icon": "assets/icons/brands/masters-union-favicon.png",
         "iconBg": "#EADDFF",
@@ -717,7 +946,7 @@
       {
         "date": "2026 · Community winner",
         "title": "Builders Connect: The Delhi Edition",
-        "desc": "FlutterFlow community gathering where I won a golden enamel pin and got properly pulled into the local builder scene.",
+        "desc": "I won an award after turning a two-model self-play exercise into a six-model competition.",
         "url": "",
         "icon": "assets/icons/brands/flutterflow.png",
         "iconBg": "#FFF0D1",
@@ -805,48 +1034,28 @@
     ],
     "featured": [
       {
-        "date": "2026 · 3rd Place",
-        "title": "Winner, OpenAI International Codex Hackathon",
-        "desc": "Built Catalyst with Team Becodes. Catalyst has received ₹12 lakh in aggregate funding from OpenAI.",
-        "url": "https://github.com/Rtx09x/catalyst",
-        "icon": "assets/icons/brands/openai-black.svg",
-        "iconBg": "#DDE8FF",
-        "iconColor": "#1565C0"
+        "title": "OpenAI International Codex Hackathon",
+        "date": "Winner · 3rd place",
+        "desc": "My team placed third and won ₹5 lakh at OpenAI Build Week. I led engineering and built the materials science tools in Catalyst.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483823122261925890/"
       },
       {
-        "date": "2026 · Award recipient",
         "title": "Learning on Graphs New Delhi",
-        "desc": "Award recipient at Learning on Graphs New Delhi at IIT Delhi, a Mastercard AI Garage, IIT Delhi, TigerGraph, and Yardi School of AI gathering that set the rest of this work in motion.",
-        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443731485163008000/",
-        "icon": "assets/icons/brands/log-2026-light.png",
-        "iconBg": "#FFF0D1",
-        "iconColor": "#8A4D00",
-        "icon2": "assets/icons/brands/mastercard-mark.svg",
-        "icons": [
-          "assets/icons/brands/iit-delhi-seal.png",
-          "assets/icons/brands/yardi-school-ai.jpg",
-          "assets/icons/brands/tigergraph-orange.png"
-        ]
+        "date": "Research award · IIT Delhi",
+        "desc": "My first conference, my first research award. At IIT Delhi I met the researchers who got me thinking about combining graph learning with materials discovery.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7443731485163008000/"
       },
       {
-        "date": "2026 · 2× Finalist",
-        "title": "IIT ISM Dhanbad E-Summit",
-        "desc": "Solo PitchFund finalist with Catalyst; also reached the VentureX final with BloodGrid during the five-day E-Summit.",
-        "url": "https://github.com/Rtx09x/catalyst",
-        "icon": "https://ik.imagekit.io/syustaging/SYU_PREPROD/logo_ruR49dQjz.webp?tr=w-3840",
-        "iconBg": "#EADDFF",
-        "iconColor": "#4F378B",
-        "icon2": null
+        "title": "AWS Ship Happens",
+        "date": "2nd place · 31 October 2026",
+        "desc": "I took second place at Ship Happens, an AWS hackathon held at Juspay Technologies in Gurugram.",
+        "url": "https://luma.com/3a6pe067"
       },
       {
-        "date": "2026 · Academia invite",
-        "title": "SEMICON India 2026",
-        "desc": "Invited with Academia access to the conference and exhibition at Yashobhoomi, spanning semiconductor manufacturing, RISC-V, advanced compute and quantum hardware.",
-        "url": "https://www.semiconindia.org/",
-        "icon": "https://www.semiconindia.org/sites/semiconindia.org/files/styles/555x370/public/2024-03/logo%20with%20border_0.jpg.webp?h=9b267253&itok=u4lAKEsp",
-        "iconBg": "#DDE8FF",
-        "iconColor": "#1565C0",
-        "icon2": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/amd.svg"
+        "title": "Agent{A}thon NCR",
+        "date": "1st prize · 2026",
+        "desc": "I won first prize with Catalyst, my workspace for materials discovery.",
+        "url": "https://www.linkedin.com/posts/rtx09x_hackathon-ai-aiagents-activity-7476959909159297025-YGEH"
       }
     ]
   },
@@ -857,58 +1066,266 @@
     "albumUrl": "https://photos.app.goo.gl/Hacgpopo7gPGrCSx7",
     "albumLabel": "Open the full album",
     "items": [
-      { "src": "assets/gallery/01.webp", "shape": "portrait", "caption": "The camera roll occasionally remembers that flowers exist." },
-      { "src": "assets/gallery/02.webp", "shape": "portrait", "caption": "One tiny branch doing an unreasonable amount of aesthetic labour." },
-      { "src": "assets/gallery/03.webp", "shape": "portrait", "caption": "High-stakes negotiations with the smallest stakeholder in the room." },
-      { "src": "assets/gallery/04.webp", "shape": "portrait", "caption": "Peace treaty signed. The delegate declined further comment." },
-      { "src": "assets/gallery/05.webp", "shape": "portrait", "caption": "The laptop stopped being a laptop and acquired server responsibilities." },
-      { "src": "assets/gallery/06.webp", "shape": "wide", "caption": "The bottle I lost was not empty. It was carrying lore." },
-      { "src": "assets/gallery/07.webp", "shape": "portrait", "caption": "The new aeroplane, currently in its trust-the-process phase." },
-      { "src": "assets/gallery/08.webp", "shape": "landscape", "caption": "Builders, laptops, and the dangerous belief that this might work." },
-      { "src": "assets/gallery/09.webp", "shape": "landscape", "caption": "Builders Connect, before the networking became LinkedIn archaeology." },
-      { "src": "assets/gallery/10.webp", "shape": "landscape", "caption": "The FlutterFlow uniform: black tee, event badge, unreasonable optimism." },
-      { "src": "assets/gallery/11.webp", "shape": "landscape", "caption": "A group selfie is just distributed proof of attendance." },
-      { "src": "assets/gallery/12.webp", "shape": "portrait", "caption": "Paytm visitor 532. Open-innovation menace number one." },
-      { "src": "assets/gallery/13.webp", "shape": "landscape", "caption": "Microsoft India, photographed before I went inside to cause software." },
-      { "src": "assets/gallery/14.webp", "shape": "portrait", "caption": "Four wristbands, one shared delusion that sleep was optional." },
-      { "src": "assets/gallery/15.webp", "shape": "landscape", "caption": "Pizza, laptops, and the ancient ritual of pretending this is dinner." },
-      { "src": "assets/gallery/16.webp", "shape": "landscape", "caption": "Masters' Union: where every wall quietly asks what you are building." },
-      { "src": "assets/gallery/17.webp", "shape": "landscape", "caption": "IIIT Delhi. Excellent research, aggressively consonant-heavy name." },
-      { "src": "assets/gallery/18.webp", "shape": "landscape", "caption": "IBM in the background, curiosity doing the actual heavy lifting." },
-      { "src": "assets/gallery/19.webp", "shape": "landscape", "caption": "Built a civic-sense game. Naturally, chaos required two screens." },
-      { "src": "assets/gallery/20.webp", "shape": "landscape", "caption": "The traditional post-build portrait: tired, pleased, still debugging." },
-      { "src": "assets/gallery/21.webp", "shape": "landscape", "caption": "Cursor roadshow. The cursor moved; several sleep schedules did not." },
-      { "src": "assets/gallery/22.webp", "shape": "portrait", "caption": "A balanced founder diet: one surviving slice and suspiciously red liquid." },
-      { "src": "assets/gallery/23.webp", "shape": "landscape", "caption": "The meeting had laptops. The table had seen things." },
-      { "src": "assets/gallery/24.webp", "shape": "landscape", "caption": "Founder conversations, now available in low-light group-selfie format." },
-      { "src": "assets/gallery/25.webp", "shape": "portrait", "caption": "Lab benches: where clean diagrams go to encounter physical reality." },
-      { "src": "assets/gallery/26.webp", "shape": "landscape", "caption": "Another room, another laptop, another completely reasonable ambition." },
-      { "src": "assets/gallery/27.webp", "shape": "portrait", "caption": "IIT ISM E-Summit badge: wearable evidence that Dhanbad happened." },
-      { "src": "assets/gallery/28.webp", "shape": "landscape", "caption": "Spider-Man on screen, scheduling logistics defeated off screen." },
-      { "src": "assets/gallery/29.webp", "shape": "wide", "caption": "A room full of builders and approximately twelve remaining CPU cores." },
-      { "src": "assets/gallery/30.webp", "shape": "portrait", "caption": "The stage: humanity's preferred device for making standing feel official." },
-      { "src": "assets/gallery/31.webp", "shape": "wide", "caption": "Masters' Union, captured mid-ceremony and pre-snack migration." },
-      { "src": "assets/gallery/32.webp", "shape": "wide", "caption": "Explaining the graph like it had personally offended me." },
-      { "src": "assets/gallery/33.webp", "shape": "wide", "caption": "Scientific AI, now with a giant colourful molecule for dramatic effect." },
-      { "src": "assets/gallery/34.webp", "shape": "wide", "caption": "The exact face of someone about to add one more feature." },
-      { "src": "assets/gallery/35.webp", "shape": "wide", "caption": "We built the thing. Someone found a certificate. Civilization continued." },
-      { "src": "assets/gallery/36.webp", "shape": "wide", "caption": "The whole room, briefly persuaded to face the same camera." },
-      { "src": "assets/gallery/37.webp", "shape": "landscape", "caption": "CREATE. Subtle wall. No pressure whatsoever." },
-      { "src": "assets/gallery/38.webp", "shape": "portrait", "caption": "Audience mode: listening carefully while the next idea boots up." },
-      { "src": "assets/gallery/39.webp", "shape": "portrait", "caption": "Question asked. Microphone acquired. Social anxiety politely overruled." },
-      { "src": "assets/gallery/40.webp", "shape": "landscape", "caption": "An award at the FlutterFlow event." },
-      { "src": "assets/gallery/41.webp", "shape": "wide", "caption": "Holding hands for an activity. That was the entire plot." },
-      { "src": "assets/gallery/42.webp", "shape": "wide", "caption": "Apparently the hand gestures are part of the architecture diagram." },
-      { "src": "assets/gallery/43.webp", "shape": "wide", "caption": "Still explaining. The slide never stood a chance." },
-      { "src": "assets/gallery/44.webp", "shape": "wide", "caption": "Collecting a prize at the GDG event at IPEC University." },
-      { "src": "assets/gallery/45.webp", "shape": "screen contain", "caption": "Grass touched. Evidence secured. Achievement unlocked." },
-      { "src": "assets/gallery/46.webp", "shape": "screen contain", "caption": "The recursive social-media event: posting about the post about the event." },
-      { "src": "assets/gallery/47.webp", "shape": "wide contain", "caption": "The group photo before everyone dissolved back into Discord servers." },
-      { "src": "assets/gallery/48.webp", "shape": "screen contain", "caption": "Linus Torvalds telling AI haters to fork off. Naturally, Android made it a notification." },
-      { "src": "assets/gallery/49.webp", "shape": "screen contain", "caption": "Catalyst planning for the RIT hackathon." },
-      { "src": "assets/gallery/50.webp", "shape": "square contain", "caption": "Mandatory cat intermission. Peer review was overwhelmingly positive." },
-      { "src": "assets/gallery/51.webp", "shape": "portrait contain", "caption": "Innovation has peaked. The cat now has a bed with architectural detailing." },
-      { "src": "assets/gallery/52.webp", "shape": "square contain", "caption": "The tension was not taken. The tension simply arrived." }
+      {
+        "src": "assets/gallery/01.webp",
+        "shape": "portrait",
+        "caption": "The camera roll occasionally remembers that flowers exist."
+      },
+      {
+        "src": "assets/gallery/02.webp",
+        "shape": "portrait",
+        "caption": "One tiny branch doing an unreasonable amount of aesthetic labour."
+      },
+      {
+        "src": "assets/gallery/03.webp",
+        "shape": "portrait",
+        "caption": "High-stakes negotiations with the smallest stakeholder in the room."
+      },
+      {
+        "src": "assets/gallery/04.webp",
+        "shape": "portrait",
+        "caption": "Peace treaty signed. The delegate declined further comment."
+      },
+      {
+        "src": "assets/gallery/05.webp",
+        "shape": "portrait",
+        "caption": "The laptop stopped being a laptop and acquired server responsibilities."
+      },
+      {
+        "src": "assets/gallery/06.webp",
+        "shape": "wide",
+        "caption": "The bottle I lost was not empty. It was carrying lore."
+      },
+      {
+        "src": "assets/gallery/07.webp",
+        "shape": "portrait",
+        "caption": "The new aeroplane, currently in its trust-the-process phase."
+      },
+      {
+        "src": "assets/gallery/08.webp",
+        "shape": "landscape",
+        "caption": "Builders, laptops, and the dangerous belief that this might work."
+      },
+      {
+        "src": "assets/gallery/09.webp",
+        "shape": "landscape",
+        "caption": "Builders Connect, before the networking became LinkedIn archaeology."
+      },
+      {
+        "src": "assets/gallery/10.webp",
+        "shape": "landscape",
+        "caption": "The FlutterFlow uniform: black tee, event badge, unreasonable optimism."
+      },
+      {
+        "src": "assets/gallery/11.webp",
+        "shape": "landscape",
+        "caption": "A group selfie is just distributed proof of attendance."
+      },
+      {
+        "src": "assets/gallery/12.webp",
+        "shape": "portrait",
+        "caption": "Paytm visitor 532. Open-innovation menace number one."
+      },
+      {
+        "src": "assets/gallery/13.webp",
+        "shape": "landscape",
+        "caption": "Microsoft India, photographed before I went inside to cause software."
+      },
+      {
+        "src": "assets/gallery/14.webp",
+        "shape": "portrait",
+        "caption": "Four wristbands, one shared delusion that sleep was optional."
+      },
+      {
+        "src": "assets/gallery/15.webp",
+        "shape": "landscape",
+        "caption": "Pizza, laptops, and the ancient ritual of pretending this is dinner."
+      },
+      {
+        "src": "assets/gallery/16.webp",
+        "shape": "landscape",
+        "caption": "Masters' Union: where every wall quietly asks what you are building."
+      },
+      {
+        "src": "assets/gallery/17.webp",
+        "shape": "landscape",
+        "caption": "IIIT Delhi. Excellent research, aggressively consonant-heavy name."
+      },
+      {
+        "src": "assets/gallery/18.webp",
+        "shape": "landscape",
+        "caption": "IBM in the background, curiosity doing the actual heavy lifting."
+      },
+      {
+        "src": "assets/gallery/19.webp",
+        "shape": "landscape",
+        "caption": "Built a civic-sense game. Naturally, chaos required two screens."
+      },
+      {
+        "src": "assets/gallery/20.webp",
+        "shape": "landscape",
+        "caption": "The traditional post-build portrait: tired, pleased, still debugging."
+      },
+      {
+        "src": "assets/gallery/21.webp",
+        "shape": "landscape",
+        "caption": "Cursor roadshow. The cursor moved; several sleep schedules did not."
+      },
+      {
+        "src": "assets/gallery/22.webp",
+        "shape": "portrait",
+        "caption": "A balanced founder diet: one surviving slice and suspiciously red liquid."
+      },
+      {
+        "src": "assets/gallery/23.webp",
+        "shape": "landscape",
+        "caption": "The meeting had laptops. The table had seen things."
+      },
+      {
+        "src": "assets/gallery/24.webp",
+        "shape": "landscape",
+        "caption": "Founder conversations, now available in low-light group-selfie format."
+      },
+      {
+        "src": "assets/gallery/25.webp",
+        "shape": "portrait",
+        "caption": "Lab benches: where clean diagrams go to encounter physical reality."
+      },
+      {
+        "src": "assets/gallery/26.webp",
+        "shape": "landscape",
+        "caption": "Another room, another laptop, another completely reasonable ambition."
+      },
+      {
+        "src": "assets/gallery/27.webp",
+        "shape": "portrait",
+        "caption": "IIT ISM E-Summit badge: wearable evidence that Dhanbad happened."
+      },
+      {
+        "src": "assets/gallery/28.webp",
+        "shape": "landscape",
+        "caption": "Spider-Man on screen, scheduling logistics defeated off screen."
+      },
+      {
+        "src": "assets/gallery/29.webp",
+        "shape": "wide",
+        "caption": "A room full of builders and approximately twelve remaining CPU cores."
+      },
+      {
+        "src": "assets/gallery/30.webp",
+        "shape": "portrait",
+        "caption": "The stage: humanity's preferred device for making standing feel official."
+      },
+      {
+        "src": "assets/gallery/31.webp",
+        "shape": "wide",
+        "caption": "Masters' Union, captured mid-ceremony and pre-snack migration."
+      },
+      {
+        "src": "assets/gallery/32.webp",
+        "shape": "wide",
+        "caption": "Explaining the graph like it had personally offended me."
+      },
+      {
+        "src": "assets/gallery/33.webp",
+        "shape": "wide",
+        "caption": "Scientific AI, now with a giant colourful molecule for dramatic effect."
+      },
+      {
+        "src": "assets/gallery/34.webp",
+        "shape": "wide",
+        "caption": "The exact face of someone about to add one more feature."
+      },
+      {
+        "src": "assets/gallery/35.webp",
+        "shape": "wide",
+        "caption": "We built the thing. Someone found a certificate. Civilization continued."
+      },
+      {
+        "src": "assets/gallery/36.webp",
+        "shape": "wide",
+        "caption": "The whole room, briefly persuaded to face the same camera."
+      },
+      {
+        "src": "assets/gallery/37.webp",
+        "shape": "landscape",
+        "caption": "CREATE. Subtle wall. No pressure whatsoever."
+      },
+      {
+        "src": "assets/gallery/38.webp",
+        "shape": "portrait",
+        "caption": "Audience mode: listening carefully while the next idea boots up."
+      },
+      {
+        "src": "assets/gallery/39.webp",
+        "shape": "portrait",
+        "caption": "Question asked. Microphone acquired. Social anxiety politely overruled."
+      },
+      {
+        "src": "assets/gallery/40.webp",
+        "shape": "landscape",
+        "caption": "An award at the FlutterFlow event."
+      },
+      {
+        "src": "assets/gallery/41.webp",
+        "shape": "wide",
+        "caption": "Holding hands for an activity. That was the entire plot."
+      },
+      {
+        "src": "assets/gallery/42.webp",
+        "shape": "wide",
+        "caption": "Apparently the hand gestures are part of the architecture diagram."
+      },
+      {
+        "src": "assets/gallery/43.webp",
+        "shape": "wide",
+        "caption": "Still explaining. The slide never stood a chance."
+      },
+      {
+        "src": "assets/gallery/44.webp",
+        "shape": "wide",
+        "caption": "Collecting a prize at the GDG event at IPEC University."
+      },
+      {
+        "src": "assets/gallery/45.webp",
+        "shape": "screen contain",
+        "caption": "Grass touched. Evidence secured. Achievement unlocked."
+      },
+      {
+        "src": "assets/gallery/46.webp",
+        "shape": "screen contain",
+        "caption": "The recursive social-media event: posting about the post about the event."
+      },
+      {
+        "src": "assets/gallery/47.webp",
+        "shape": "wide contain",
+        "caption": "The group photo before everyone dissolved back into Discord servers."
+      },
+      {
+        "src": "assets/gallery/48.webp",
+        "shape": "screen contain",
+        "caption": "Linus Torvalds telling AI haters to fork off. Naturally, Android made it a notification."
+      },
+      {
+        "src": "assets/gallery/49.webp",
+        "shape": "screen contain",
+        "caption": "Catalyst planning for the RIT hackathon."
+      },
+      {
+        "src": "assets/gallery/50.webp",
+        "shape": "square contain",
+        "caption": "Mandatory cat intermission. Peer review was overwhelmingly positive."
+      },
+      {
+        "src": "assets/gallery/51.webp",
+        "shape": "portrait contain",
+        "caption": "Innovation has peaked. The cat now has a bed with architectural detailing."
+      },
+      {
+        "src": "assets/gallery/52.webp",
+        "shape": "square contain",
+        "caption": "The tension was not taken. The tension simply arrived."
+      }
     ]
   },
   "creative": {
@@ -964,7 +1381,7 @@
   "connect": {
     "tag": "Reach out",
     "title": "Connect",
-    "lede": "The main places to find code, research artifacts, updates, and creative work.",
+    "handle": "@rtx09x",
     "items": [
       {
         "name": "Email",
@@ -977,7 +1394,7 @@
       },
       {
         "name": "GitHub",
-        "handle": "@Rtx09x",
+        "handle": "@rtx09x",
         "url": "https://github.com/Rtx09x",
         "icon": "assets/icons/color--github.png",
         "iconBg": "#24292e",
@@ -1001,7 +1418,7 @@
       },
       {
         "name": "Hugging Face",
-        "handle": "Rtx09x",
+        "handle": "rtx09x",
         "url": "https://huggingface.co/Rtx09x",
         "icon": "assets/icons/brands/huggingface-official.svg",
         "iconBg": "#FF9D00",
@@ -1017,7 +1434,7 @@
       },
       {
         "name": "X",
-        "handle": "@Rtx09x",
+        "handle": "@rtx09x",
         "url": "https://x.com/Rtx09x",
         "iconBg": "#111111",
         "iconColor": "#ffffff",
@@ -1025,11 +1442,16 @@
       },
       {
         "name": "Medium",
-        "handle": "@Rtx09x",
+        "handle": "@rtx09x",
         "url": "https://medium.com/@Rtx09x",
         "icon": "assets/icons/color--medium-logo.png",
         "iconBg": "#000000",
         "iconColor": "#ffffff"
+      },
+      {
+        "name": "Instagram",
+        "handle": "@rtx09x",
+        "url": "https://www.instagram.com/rtx09x/"
       }
     ]
   },
@@ -1040,19 +1462,9 @@
       "fa": "fas fa-home"
     },
     {
-      "id": "about",
-      "tip": "About",
-      "fa": "fas fa-user"
-    },
-    {
       "id": "work",
       "tip": "Work",
       "fa": "fas fa-code"
-    },
-    {
-      "id": "labs",
-      "tip": "Organizations",
-      "fa": "fas fa-building"
     },
     {
       "id": "research",
@@ -1060,19 +1472,28 @@
       "fa": "fas fa-book-open"
     },
     {
-      "id": "blogs",
-      "tip": "Blogs",
-      "fa": "fas fa-pen"
+      "id": "papers",
+      "tip": "Papers"
+    },
+    {
+      "id": "about",
+      "tip": "About",
+      "fa": "fas fa-user"
+    },
+    {
+      "id": "labs",
+      "tip": "Labs",
+      "fa": "fas fa-building"
     },
     {
       "id": "updates",
-      "tip": "Updates",
+      "tip": "Milestones",
       "fa": "fas fa-bolt"
     },
     {
-      "id": "gallery",
-      "tip": "Gallery",
-      "fa": "fas fa-camera-retro"
+      "id": "blogs",
+      "tip": "Stories",
+      "fa": "fas fa-pen"
     },
     {
       "id": "creative",
@@ -1080,9 +1501,18 @@
       "fa": "fas fa-palette"
     },
     {
+      "id": "gallery",
+      "tip": "Gallery",
+      "fa": "fas fa-camera-retro"
+    },
+    {
       "id": "connect",
       "tip": "Connect",
       "fa": "fas fa-paper-plane"
+    },
+    {
+      "id": "archive",
+      "tip": "Project archive"
     }
   ],
   "footer": "© 2026 Rudra Tiwari · Scientific AI, materials ML, and public software."

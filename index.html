@@ -1,60 +1,118 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light" data-seed="tide">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rudra Tiwari · Agent Infrastructure, Scientific ML, Developer Tools</title>
-    <meta name="description"
-        content="Portfolio of Rudra Tiwari, an independent developer-researcher building agent infrastructure, scientific ML systems, and practical developer tools.">
-    <script>
-        /* Set theme & Material You palette seed before first paint */
-        if (localStorage.getItem('theme') === 'dark') {
-            document.documentElement.setAttribute('data-theme', 'dark');
-        }
-        var savedSeed = localStorage.getItem('paletteSeed');
-        if (savedSeed && ['tide', 'sunbeam', 'orbit', 'iris'].indexOf(savedSeed) !== -1) {
-            document.documentElement.setAttribute('data-seed', savedSeed);
-        }
-    </script>
-    <link rel="icon" href="favicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/tokens.css?v=20261203-m3">
-    <link rel="stylesheet" href="css/typography.css?v=20261203-m3">
-    <link rel="stylesheet" href="css/layout.css?v=20261203-m3">
-    <link rel="stylesheet" href="css/components.css?v=20261203-m3-dock2">
-    <link rel="stylesheet" href="css/sections.css?v=20261203-m3-dock">
-    <link rel="stylesheet" href="css/blog-covers.css?v=20260907-rocket-cover">
-</head>
-
-<body>
-    <nav class="dock" id="dock" aria-label="Sections"></nav>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0752ba" />
+    <title>Rudra Tiwari — Research Engineer</title>
+    <meta
+      name="description"
+      content="Rudra Tiwari — research engineer, OpenAI International Codex Hackathon winner, founder of Open Research and creator of RudraNet."
+    />
+    <link rel="icon" href="favicon.ico?v=portrait" sizes="16x16 32x32 48x48 64x64 128x128 256x256" />
+    <link rel="apple-touch-icon" href="assets/spectral/touch-icon.png" />
+    <link rel="preload" as="image" href="assets/spectral/sky.webp" />
+    <link
+      rel="preload"
+      as="font"
+      href="assets/spectral/inter-tight-latin-wght-normal.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/sky.css" />
+    <link rel="stylesheet" href="css/chapters.css" />
+    <link rel="stylesheet" href="css/notebook.css" />
+    <link rel="stylesheet" href="css/sound.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.1" />
+      </symbol>
+    </svg>
+    <header>
+      <a class="logo" href="#home" aria-label="Rudra Tiwari home">
+        <svg viewBox="0 0 72 40" fill="currentColor" aria-hidden="true">
+          <path
+            d="M11 3h22q15 0 10 13-2 6-11 8l7 13H26l-8-19h10q4 0 5-3t-3-3H19l-8 25H0zm33 0h28l-3 9h-9l-8 25H41l8-25h-3q1-6-2-9"
+          />
+        </svg>
+      </a>
+      <nav>
+        <a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a>
+        <button id="menuToggle" aria-expanded="false" aria-controls="menu">
+          <span>More</span
+          ><svg viewBox="0 0 12 8">
+            <path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </nav>
+      <div id="menu" hidden></div>
+      <div class="actions">
+        <button id="audio" aria-label="Sound" aria-pressed="false"><i></i><span>Sound ready</span></button
+        ><a class="talk pill" href="#connect"
+          >Let's talk <svg><use href="#arrow" /></svg
+        ></a>
+      </div>
+    </header>
     <main>
-        <section id="home" class="hero"></section>
-        <section id="about"></section>
-        <section id="work"></section>
-        <section id="labs"></section>
-        <section id="research"></section>
-        <section id="blogs"></section>
-        <section id="updates"></section>
-        <section id="gallery"></section>
-        <section id="creative"></section>
-        <section id="connect"></section>
+      <section id="home">
+        <div class="vista">
+          <div class="sky"></div>
+          <div id="model">
+            <img src="assets/spectral/plane.webp" alt="Piko flying a red and white foam aircraft" />
+          </div>
+          <div class="intro">
+            <div class="role micro">Research engineer</div>
+            <h1>Rudra<br />Tiwari<span>.</span></h1>
+            <p>
+              I’m an electronics student building<br />
+              <a href="#research">AI for materials science</a>, <a href="#paperclip">apps</a> and <a href="#cutu-circuits">robots</a>.
+            </p>
+            <button
+              class="explore pill"
+              id="takeoff"
+              type="button"
+              aria-label="Take off and start the soundtrack"
+            >
+              Take off <svg aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
+            <a class="explore pill" href="#work"
+              >Explore work <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <button class="pilot" aria-label="Make Piko do a barrel roll">
+            Barrel roll!
+            <svg
+              width="60"
+              height="52"
+              viewBox="0 0 60 52"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M53 3Q55 34 6 39m12-12L5 39l15 8" />
+            </svg>
+          </button>
+          <div class="instruments micro">
+            <a class="piko-link" href="https://github.com/Rtx09x/piko" target="_blank" rel="noopener"
+              >Meet my copilot ↗</a
+            >
+            <a href="#parts" class="scroll"><b></b>Scroll to explore</a>
+            <span class="start-hint">Tap anywhere to start</span>
+            <div>New Delhi, IN <time></time></div>
+          </div>
+          <div id="parts"><span>Foam wing</span><span>Brushless motor</span></div>
+          <div class="cloud"></div>
+          <div class="mist"></div>
+        </div>
+      </section>
+      <div id="chapters"></div>
     </main>
-
-    <footer id="footer"></footer>
-
-    <noscript>
-        <p style="text-align:center; padding:40px; font-family:sans-serif;">
-            This portfolio renders from <code>content.json</code> and needs JavaScript enabled.
-        </p>
-    </noscript>
-
-    <script src="js/site.js?v=20261203-m3-dock" defer></script>
-</body>
-
+    <dialog id="viewer"></dialog>
+    <script type="module" src="js/portfolio.js"></script>
+    <script type="module" src="js/flight/scene.js"></script>
+  </body>
 </html>

@@ -1,0 +1,65 @@
+#audio[hidden] {
+  display: none;
+}
+/* When audio needs a gesture, keep the same live scene for the opening. */
+#takeoff,
+.start-hint {
+  display: none;
+}
+.boarding {
+  overflow: hidden;
+}
+.boarding .scroll,
+.boarding a.explore {
+  display: none;
+}
+.boarding #takeoff {
+  display: flex;
+  background: var(--sun);
+  border-color: transparent;
+  cursor: pointer;
+}
+#takeoff svg {
+  transform: none;
+}
+#takeoff:hover {
+  background: white;
+}
+.boarding .start-hint {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.start-hint:before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sun);
+  animation: launch 1.7s ease-out infinite;
+}
+@keyframes launch {
+  from {
+    box-shadow: 0 0 0 0 #ffcd52aa;
+  }
+  to {
+    box-shadow: 0 0 0 11px transparent;
+  }
+}
+@media (min-width: 761px) {
+  .start-hint {
+    position: absolute;
+    left: 50%;
+    translate: -50% 0;
+  }
+}
+@media (max-width: 370px) {
+  .start-hint {
+    letter-spacing: 0.025em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .boarding {
+    overflow: auto;
+  }
+}
